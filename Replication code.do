@@ -150,7 +150,7 @@ anova Q16 i.GOV##i.PER
 
 ***Statistics in Table 9***
 reg competence m1 m2 m1_m2
-listcoef, std help ///this command produce y-standardized coefficients in column "bStdY"
+listcoef, std help ///this command produces y-standardized coefficients in column "bStdY"
 reg benevolence m1 m2 m1_m2
 listcoef, std help
 reg integrity m1 m2 m1_m2
@@ -254,7 +254,7 @@ anova Q16 GOV##PER Q1 Q2
 
 ***Statistics in Table A3***
 reg COMPETE m1 m2 m1_m2 Q1 Q2
-listcoef, std help ///this command produce y-standardized coefficients in column "bStdY"
+listcoef, std help ///this command produces y-standardized coefficients in column "bStdY"
 reg BENEVO m1 m2 m1_m2 Q1 Q2
 listcoef, std help
 reg INTEGR m1 m2 m1_m2 Q1 Q2
